@@ -1,6 +1,6 @@
 ### Hamas A. Rahman
 
-I spend most of my time taking algorithms apart to see how they actually behave, testing mathematical hunches, and exploring number-theory rabbit holes like the Collatz conjecture. I usually prototype ideas and experiments in Python, then bring them down to C, C++, or Rust when performance or hardware constraints matter.
+PRNG hobbyist here. I spend most of my time taking algorithms apart to see how they actually behave, testing mathematical hunches, and exploring number-theory rabbit holes like the Collatz conjecture. I usually prototype ideas and experiments in Python, then bring them down to C, C++, or Rust when performance or hardware constraints matter.
 
 **Current research**
 - **[RA-PRNG (`ra_core`)](https://github.com/hamzy-hams/ra_prng)**: A family of deterministic 2D-addressable `(key, addr)` pseudorandom number generators built from first-principles permutation and state-mixing experiments, with C11/SIMD implementations and Python bindings. ([Technical write-up](https://hamzy-hams.github.io/notes/ra-core-v2.html))
